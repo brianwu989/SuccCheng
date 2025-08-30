@@ -1,0 +1,9 @@
+format: jb-book
+root: index
+chapters:
+  - file: intro
+  - file: landscape
+  - file: altar
+  - file: distribution
+  - file: temples
+  - file: gallery

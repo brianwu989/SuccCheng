@@ -1,0 +1,20 @@
+title: 開臺尊王專題
+author: Boxun
+
+execute:
+  execute_notebooks: auto
+
+html:
+  logo: images/logo.png
+
+# MyST 擴充，讓 ```{bibliography} 這類 fenced 指令可用
+myst_enable_extensions:
+  - colon_fence
+
+# 啟用 bibtex（只要指定 bib 檔，JB 會自動載入 sphinxcontrib-bibtex）
+sphinx:
+  config:
+    bibtex_bibfiles:
+      - references.bib
+    bibtex_reference_style: author_year
+

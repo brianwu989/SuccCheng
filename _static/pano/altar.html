@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>紅檀配置全景</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.css">
+<style>body{margin:0}#panorama{width:100%;height:580px}</style>
+</head><body>
+<div id="panorama"></div>
+<script src="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.js"></script>
+<script>
+pannellum.viewer('panorama',{
+  "default":{"firstScene":"scene1","autoLoad":true,"author":"Wu BoXun","title":"紅檀配置全景","northOffset":0},
+  "scenes":{
+    "scene1":{
+      "type":"equirectangular",
+      "panorama":"altar/36001.jpg",
+      "title":"紅檀配置（場景一）",
+      "pitch":0,"yaw":0,
+      "hotSpots":[
+        {"pitch":1,"yaw":80,"type":"scene","text":"前往細節場景","sceneId":"scene2"}
+      ]
+    },
+    "scene2":{
+      "type":"equirectangular",
+      "panorama":"altar/36002.jpg",
+      "title":"紅檀細節（場景二）",
+      "pitch":0,"yaw":180,
+      "hotSpots":[
+        {"pitch":-6,"yaw":-150,"type":"scene","text":"回到主場景","sceneId":"scene1"}
+      ]
+    }
+  }
+});
+</script>
+</body></html>
